@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:audioplayers/audioplayers.dart';
+import 'package:tune_app/screens/home.dart';
 
 void main() {
   runApp(const Tune_App());
@@ -10,14 +12,7 @@ class Tune_App extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: Scaffold(
-        appBar: AppBar(
-          backgroundColor: Color(0xff28353c),
-          title: Center(
-            child: Text('Flutter Tune', style: TextStyle(color: Colors.white)),
-          ),
-        ),
-      ),
+      home: HomeScreen()
     );
   }
 }

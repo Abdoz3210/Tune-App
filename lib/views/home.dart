@@ -23,18 +23,19 @@ class HomeView extends StatelessWidget {
         ),
       ),
       body: Column(
-        // mainAxisSize: MainAxisSize.max,
-        // mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        children: getItems(),
+        children: //getItems(),
+        items
+            .map((e) => Items(items: e))
+            .toList(),
       ),
     );
   }
 
-  List<Items> getItems() {
-    List<Items> tuneItems = [];
-    for (var i = 0; i < items.length; i++) {
-      tuneItems.add(Items(items: items[i]));
-    }
-    return tuneItems;
-  }
+  // List<Items> getItems() {
+  //   List<Items> tuneItems = [];
+  //   for (var i = 0; i < items.length; i++) {
+  //     tuneItems.add(Items(items: items[i]));
+  //   }
+  //   return tuneItems;
+  // }
 }

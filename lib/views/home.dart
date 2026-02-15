@@ -2,8 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:tune_app/Models/models.dart';
 import 'package:tune_app/widgets/items.dart';
 
+/// The main view of the application, displaying a list of playable tune items.
 class HomeView extends StatelessWidget {
+  /// Creates the [HomeView].
   const HomeView({super.key});
+
+  /// A list of [ItemsModel] representing the tune items to be displayed.
   final List<ItemsModel> items = const [
     ItemsModel(color: Colors.red, audio: "note1.wav"),
     ItemsModel(color: Colors.black, audio: "note2.wav"),

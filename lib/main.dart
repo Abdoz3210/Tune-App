@@ -5,12 +5,14 @@ void main() {
   runApp(const TuneApp());
 }
 
+/// The root widget of the application.
 class TuneApp extends StatelessWidget {
+  /// Creates the [TuneApp] widget.
   const TuneApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: HomeView());
+    return MaterialApp(debugShowCheckedModeBanner: false, home: HomeView());
   }
 }
 

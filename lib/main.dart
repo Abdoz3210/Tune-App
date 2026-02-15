@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:tune_app/screens/home.dart';
+import 'package:tune_app/views/home.dart';
 
 void main() {
   runApp(const TuneApp());
@@ -10,7 +10,7 @@ class TuneApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: HomeScreen());
+    return MaterialApp(home: HomeView());
   }
 }
 

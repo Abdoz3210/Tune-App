@@ -1,11 +1,11 @@
-import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/material.dart';
+import 'package:tune_app/Models/models.dart';
 
 class Items extends StatelessWidget {
-  const Items({super.key, required this.audio, required this.color});
-
-  final Color color;
-  final String audio;
+  const Items({super.key, required this.items});
+  final ItemsModel items;
+  // final Color color;
+  // final String audio;
 
   @override
   Widget build(BuildContext context) {
@@ -13,12 +13,11 @@ class Items extends StatelessWidget {
       // flex: 1,
       child: GestureDetector(
         onTap: () async {
-          final player = AudioPlayer();
-          await player.play(AssetSource(audio));
+          items.playAudio();
         },
         child: Container(
           // height: MediaQuery.of(context).size.height / 7.5,
-          color: color,
+          color: items.color,
           alignment: Alignment.center,
         ),
       ),
